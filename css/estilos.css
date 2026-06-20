@@ -1,0 +1,221 @@
+/* =======================================================
+   1. RESET GLOBAL Y ESTILOS BASE
+   ======================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Century Gothic', 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =======================================================
+   2. ENCABEZADO Y NAVEGACIÓN (MENÚ)
+   ======================================================= */
+header {
+    background-color: #000000;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #222222;
+}
+
+header h1 {
+    font-size: 2.6rem;
+    letter-spacing: 4px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #666666;
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 5px;
+    border-bottom: 1px solid transparent;
+}
+
+/* INTERACTIVIDAD: El menú reacciona sutilmente al pasar el cursor */
+nav a:hover {
+    color: #888888;
+    border-bottom: 1px solid #888888;
+}
+
+/* =======================================================
+   3. ESTRUCTURA DE CONTENIDO Y MAQUETACIÓN
+   ======================================================= */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    color: #666666;
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+
+/* Banner acoplado sin recortes */
+.banner-img {
+    width: 100%;
+    height: auto; 
+    max-height: none; 
+    object-fit: contain; 
+    border: 1px solid #222222;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* =======================================================
+   4. TARJETAS INTERACTIVAS (GALERÍA DE IMÁGENES Y VIDEOS)
+   ======================================================= */
+.tarjeta {
+    background-color: #111111;
+    border: 1px solid #222222;
+    padding: 20px;
+    width: 310px;
+    border-radius: 4px;
+    overflow: hidden; /* Evita que el zoom de la foto se salga de la tarjeta */
+    position: relative;
+    cursor: pointer;
+    /* INTERACTIVIDAD: Transición suave de movimientos y sombras */
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* INTERACTIVIDAD: La tarjeta flota y se ilumina al pasar el mouse */
+.tarjeta:hover {
+    transform: translateY(-10px); 
+    border-color: #ffffff; 
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1); 
+}
+
+.tarjeta img, .tarjeta video {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #222222;
+    margin-bottom: 15px;
+    /* INTERACTIVIDAD: Transición suave para los efectos internos */
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* INTERACTIVIDAD: Mini zoom elegante en las fotos al pasar el cursor */
+.tarjeta:hover img {
+    transform: scale(1.05); 
+    filter: brightness(1.1); 
+}
+
+.precio {
+    color: #888888;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* =======================================================
+   5. FORMULARIO INTERACTIVO (PÁGINA DE CONTACTO)
+   ======================================================= */
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    background: #111111;
+    padding: 40px;
+    border: 1px solid #222222;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px;
+    background: #1a1a1a;
+    border: 1px solid #333333;
+    color: #ffffff;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    /* INTERACTIVIDAD: Transición para el enfoque de escritura */
+    transition: all 0.3s ease;
+}
+
+/* INTERACTIVIDAD: Los campos brillan en blanco cuando das clic para escribir */
+input:focus, textarea:focus {
+    outline: none;
+    background: #222222;
+    border-color: #ffffff; 
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.2); 
+    padding-left: 18px; /* Desplazamiento estético del cursor */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid #ffffff;
+    /* INTERACTIVIDAD: Transición para la inversión de color */
+    transition: all 0.3s ease;
+}
+
+/* INTERACTIVIDAD: El botón invierte colores y expande su texto al apuntarlo */
+button:hover {
+    background: #000000; 
+    color: #ffffff; 
+    border-color: #ffffff;
+    letter-spacing: 3px; 
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.15);
+}
+
+/* =======================================================
+   6. PIE DE PÁGINA (FOOTER)
+   ======================================================= */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #000000;
+    color: #444444;
+    font-size: 0.8rem;
+    border-top: 1px solid #222222;
+    margin-top: 60px;
+}
